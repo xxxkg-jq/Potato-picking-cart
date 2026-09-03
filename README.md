@@ -1,6 +1,6 @@
-# Potato-picking-cart
-Smart Car Based on the Intelligent Agricultural Equipment Competition
-This is a smart task vehicle project: the main board is responsible for the movement of the chassis, while the subordinate board handles the control of its working mechanisms. The main board and the subordinate board work together to carry out the tasks through serial communication.
+马铃薯捡拾机器人
+基于智能农业设备的智能汽车竞赛项目  
+这是一款智能作业车辆：主板负责控制底盘的移动，而从板则负责操控其各种工作机构。主板与从板通过串行通信相互配合，从而完成各项任务。
 
 1、程序文件夹说明
 
