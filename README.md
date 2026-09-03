@@ -9,3 +9,7 @@ Dong-fanghong-master
 
 Dong-fanghong-cong
 从板代码：作业机构的程序 ；
+
+2、视频展示
+
+视频：本视频为调试过程中的拍摄的，并非最终效果；最终准确率可以达到100%；
